@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Virat Kohli",
+    "country": "India",
+    "picture": "https://wallpaperaccess.com/full/2009409.jpg",
+    "hand": "Right Hand Bat",
+    "type": "Batsman",
+    "price": 1500000,
+    "ratting": 9.8
+  },
+  {
+    "id": 2,
+    "name": "Joe Root",
+    "country": "England",
+    "picture": "https://wallpaperaccess.com/full/4045650.jpg",
+    "hand": "Right Hand Bat",
+    "type": "Batsman",
+    "price": 1300000,
+    "ratting": 9.5
+  },
+  {
+    "id": 3,
+    "name": "Kane Williamson",
+    "country": "New Zealand",
+    "picture": "https://wallpaperaccess.com/full/1776405.jpg",
+    "hand": "Right Hand Bat",
+    "type": "Batsman",
+    "price": 1250000,
+    "ratting": 9.4
+  },
+  {
+    "id": 4,
+    "name": "Steve Smith",
+    "country": "Australia",
+    "picture": "https://wallpapers.ipl.com/files/preview/1280x800/465891763775789gevaqpakztwjpdylsblzdyf4mnpn90sfye2swxqvooyreydkwqsbbj8lrspmnzdstbdng6ycuogfueoru5nzohlcilwkfjkdcs8z.jpg",
+    "hand": "Right Hand Bat",
+    "type": "Batsman",
+    "price": 1400000,
+    "ratting": 9.6
+  },
+  {
+    "id": 5,
+    "name": "Ben Stokes",
+    "country": "England",
+    "picture": "https://wallpaperaccess.com/full/2940380.jpg",
+    "hand": "Left Hand Bat",
+    "type": "All Rounder",
+    "price": 1450000,
+    "ratting": 9.7
+  },
+  {
+    "id": 6,
+    "name": "Shakib Al Hasan",
+    "country": "Bangladesh",
+    "picture": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8402/live/6b7730c0-d04c-11ef-8d09-bb865d9431ef.jpg.webp",
+    "hand": "Left Hand Bat",
+    "type": "All Rounder",
+    "price": 1200000,
+    "ratting": 9.3
+  },
+  {
+    "id": 7,
+    "name": "Babar Azam",
+    "country": "Pakistan",
+    "picture": "https://e1.pxfuel.com/desktop-wallpaper/423/205/desktop-wallpaper-babar-azam-cwc19-by-ziafayyaz10-babar-azam.jpg",
+    "hand": "Right Hand Bat",
+    "type": "Batsman",
+    "price": 1350000,
+    "ratting": 9.5
+  },
+  {
+    "id": 8,
+    "name": "Rashid Khan",
+    "country": "Afghanistan",
+    "picture": "https://wallpaperaccess.com/full/5396012.jpg",
+    "hand": "Right Hand Bat",
+    "type": "Bowler",
+    "price": 1100000,
+    "ratting": 9.2
+  },
+  {
+    "id": 9,
+    "name": "Jasprit Bumrah",
+    "country": "India",
+    "picture": "https://onecricketnews.akamaized.net/parth-editor/oc-dashboard/news-images-prod/1736582383341_Jasprit_Bumrah.jpg?type=hq",
+    "hand": "Right Hand Bat",
+    "type": "Bowler",
+    "price": 1250000,
+    "ratting": 9.4
+  },
+  {
+    "id": 10,
+    "name": "David Warner",
+    "country": "Australia",
+    "picture": "https://wallpapers.ipl.com/files/preview/1280x896/465891762566764nmrbaqyarvlrxv2u7rop1nzota6pg6oa3gwzkrvb07c2lqpwvbo0kdz78c0vsrhnqtlsrtxnyiyyufeagls7ctwcypdbg2vr4qfa.jpg",
+    "hand": "Left Hand Bat",
+    "type": "Batsman",
+    "price": 1150000,
+    "ratting": 9.1
+  },
+  {
+    "id": 11,
+    "name": "Jos Buttler",
+    "country": "England",
+    "picture": "https://media.gettyimages.com/id/2147859721/photo/cricket-ind-ipl-t20-kolkata-rajasthan.jpg?s=1024x1024&w=gi&k=20&c=9i5TPqQJZual1Xnp6HvFREypzCvVIJz7LdXf7nOMnrc=",
+    "hand": "Right Hand Bat",
+    "type": "Wicket Keeper",
+    "price": 1200000,
+    "ratting": 9.3
+  },
+  {
+    "id": 12,
+    "name": "Hardik Pandya",
+    "country": "India",
+    "picture": "https://i.pinimg.com/736x/f7/8f/4b/f78f4b88d53ca3d39e5b3f54c55eaa4a.jpg",
+    "hand": "Right Hand Bat",
+    "type": "All Rounder",
+    "price": 1300000,
+    "ratting": 9.2
+  }
+]
